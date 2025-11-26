@@ -33,7 +33,7 @@ A dynamic web-based application that helps users plan and manage wedding events 
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Sanjai-K-learner/Wedding-Event-Management.git
+   git clone https://github.com/Sivapriya22112004/ProU.git
 2. **Place the Folder**  
     - Move the project folder to your htdocs (XAMPP) or www (WAMP) directory.
 
@@ -51,20 +51,13 @@ Wedding-Event-Management/
 ├── Images/
 
 ## 👨‍💻 Author
-**Sanjai K — sanjaikannan2410@gmail.com**
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/sanjai-k-5b1206299/) 
-
-[![GitHub](https://img.shields.io/badge/-GitHub-100000?logo=github&logoColor=white&style=flat-square)](https://github.com/Sanjai-K-learner)
-
-
-## 🤝 Contributing
-  Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+**Sivapriya A — sivapriya7986@gmail.com**
 
 ## 💡 Future Improvements
 
 - Admin dashboard for event monitoring
 - Email notifications on booking
 - Payment gateway integration
+
 
 
